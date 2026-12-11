@@ -160,37 +160,37 @@ Execute the program using runserver command.
 
         <tr>
             <td>1</td>
-            <td>CA</td>
+            <td>19MA201</td>
             <td>Calculus Algebra</td>
         </tr>
 
         <tr>
             <td>2</td>
-            <td>FWAD</td>
+            <td>CS3414</td>
             <td>Fundamentals of Web Application Development</td>
         </tr>
 
         <tr>
             <td>3</td>
-            <td>CDS</td>
+            <td>19EY708</td>
             <td>Career Development Skills</td>
         </tr>
 
         <tr>
             <td>4</td>
-            <td>PS</td>
+            <td>19EN105</td>
             <td>Public Speaking</td>
         </tr>
 
         <tr>
             <td>5</td>
-            <td>DE</td>
+            <td>19EE404</td>
             <td>Digital Electronics</td>
         </tr>
 
         <tr>
             <td>6</td>
-            <td>PP</td>
+            <td>19AI301</td>
             <td>Python Programming</td>
         </tr>
 
@@ -200,7 +200,8 @@ Execute the program using runserver command.
 </html>
 ```
 # OUTPUT
-<img width="1920" height="1080" alt="Screenshot (48)" src="https://github.com/user-attachments/assets/60f96909-5bea-4fe6-9dfc-7cb9eca43662" />
+<img width="1920" height="1080" alt="Screenshot (52)" src="https://github.com/user-attachments/assets/ec4aceac-9073-42d3-bdd4-7c788ad85b9d" />
+
 
 
 # RESULT
